@@ -37,9 +37,9 @@ $response->http();
 
 ## Requirements
 
-- PHP 8.2+
-- Guzzle 7.5+ (`guzzlehttp/guzzle`) — Composer installs it with this package. Laravel 10 does not ship Guzzle by default; 11 and 12 do.
-- Laravel 10, 11, or 12 (or `illuminate/http` + `illuminate/support` outside a full Laravel app)
+- PHP 8.2+ (8.3+ for Laravel 13)
+- Guzzle 7.5+ (`guzzlehttp/guzzle`) — Composer installs it with this package. Laravel 10 does not ship Guzzle by default; 11, 12, and 13 do.
+- Laravel 10, 11, 12, or 13 (or `illuminate/http` + `illuminate/support` outside a full Laravel app)
 
 ## Installation
 
